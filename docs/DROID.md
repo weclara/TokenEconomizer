@@ -44,7 +44,7 @@ knowledge every few sessions, and needs a side call.
 ## Install
 
 ```sh
-git clone https://github.com/microsoft/TokenEconomizer.git
+git clone https://github.com/weclara/TokenEconomizer.git
 cd TokenEconomizer
 python scripts/build_plugin.py --droid
 droid plugin marketplace add "$PWD/dist/tokeneconomizer-droid"

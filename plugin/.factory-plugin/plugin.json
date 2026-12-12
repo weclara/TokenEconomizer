@@ -5,8 +5,8 @@
   "author": {
     "name": "TokenEconomizer authors"
   },
-  "homepage": "https://github.com/microsoft/TokenEconomizer",
-  "repository": "https://github.com/microsoft/TokenEconomizer",
+  "homepage": "https://github.com/weclara/TokenEconomizer",
+  "repository": "https://github.com/weclara/TokenEconomizer",
   "license": "MIT",
   "keywords": ["cost", "tokens", "context", "hooks", "micro-skills", "failure-loops", "droid"]
 }

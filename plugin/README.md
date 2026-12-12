@@ -27,7 +27,7 @@ No extra API key is needed. Plugins load when a session starts, so start a new s
 installing. Claude Code, Codex and the Copilot CLI install from a clone of this repository:
 
 ```bash
-git clone https://github.com/microsoft/TokenEconomizer.git
+git clone https://github.com/weclara/TokenEconomizer.git
 ```
 
 Keep the clone where it is: the installed plugin runs from it.
@@ -190,7 +190,7 @@ Requires Python >= 3.10 on PATH and Copilot signed in inside VS Code.
 
 1. Open your project and select **Copilot** as the chat session target.
 2. Press **Ctrl+Shift+P**, run **Chat: Manage Plugin Marketplaces**, and choose **Add Marketplace**.
-3. Enter `microsoft/TokenEconomizer` (or the path to your local clone).
+3. Enter `weclara/TokenEconomizer` (or the path to your local clone).
 4. Select the `tokeneconomizer` marketplace, choose **Browse**, and install `tokeneconomizer`.
 
 If you install from GitHub rather than a local clone (or on Windows without Git symlink
@@ -341,10 +341,10 @@ history.
 **1. Install.** The repository is a Pi package, so Pi installs it like any other:
 
 ```bash
-pi install git:github.com/microsoft/TokenEconomizer
+pi install git:github.com/weclara/TokenEconomizer
 ```
 
-(Over SSH: `pi install git:git@github.com:microsoft/TokenEconomizer`. From a clone:
+(Over SSH: `pi install git:git@github.com:weclara/TokenEconomizer`. From a clone:
 `pi install /path/to/TokenEconomizer`.) On Pi 0.99.x, install nothing: clone the repository and
 start each session with `pi --extension /path/to/TokenEconomizer/plugin/pi/tokeneconomizer.ts`,
 using your clone's full path; `git pull` in the clone updates it.
@@ -366,7 +366,7 @@ is a wrapper the calls should not run, set `pi_cli` to the real one.
 
 **Update.** `pi update --extensions` (plain `pi update` does not update extensions).
 
-**Uninstall.** `pi remove git:github.com/microsoft/TokenEconomizer` (the source you installed
+**Uninstall.** `pi remove git:github.com/weclara/TokenEconomizer` (the source you installed
 from); `pi config` turns it off without removing it. Optional: `rm -rf ~/.tokeneconomizer`.
 
 ## Cursor
@@ -406,7 +406,7 @@ Experimental; verified on grok 1.0.70. Grok runs Claude Code plugins and their h
 installs as the Claude Code one does:
 
 ```sh
-git clone https://github.com/microsoft/TokenEconomizer.git
+git clone https://github.com/weclara/TokenEconomizer.git
 grok plugin marketplace add "$PWD/TokenEconomizer"
 grok plugin install tokeneconomizer --trust
 ```

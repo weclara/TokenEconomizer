@@ -126,7 +126,7 @@ in one of your repositories.
 **Claude Code**
 
 ```sh
-git clone https://github.com/microsoft/TokenEconomizer.git
+git clone https://github.com/weclara/TokenEconomizer.git
 claude plugin marketplace add "$PWD/TokenEconomizer"
 claude plugin install tokeneconomizer@tokeneconomizer
 ```
@@ -138,7 +138,7 @@ Code updates, run `/tokeneconomizer:toolprune refresh-catalog`.
 **Codex**
 
 ```sh
-git clone https://github.com/microsoft/TokenEconomizer.git
+git clone https://github.com/weclara/TokenEconomizer.git
 codex plugin marketplace add "$PWD/TokenEconomizer"
 codex plugin add tokeneconomizer@tokeneconomizer
 ```
@@ -155,7 +155,7 @@ with the **Copilot** session target, without GitHub CLI or standalone Copilot CL
 **Copilot CLI**
 
 ```sh
-git clone https://github.com/microsoft/TokenEconomizer.git
+git clone https://github.com/weclara/TokenEconomizer.git
 copilot plugin marketplace add "$PWD/TokenEconomizer"
 copilot plugin install tokeneconomizer@tokeneconomizer
 ```
@@ -167,7 +167,7 @@ Copilot updates, run `/tokeneconomizer:toolprune refresh-catalog`.
 **Pi**
 
 ```sh
-pi install git:github.com/microsoft/TokenEconomizer
+pi install git:github.com/weclara/TokenEconomizer
 ```
 
 Start `pi` and run `/te status`.
@@ -175,7 +175,7 @@ Start `pi` and run `/te status`.
 **Factory Droid** (experimental; micro-skills, the loop guard and session cost, not tool pruning)
 
 ```sh
-git clone https://github.com/microsoft/TokenEconomizer.git
+git clone https://github.com/weclara/TokenEconomizer.git
 cd TokenEconomizer
 python scripts/build_plugin.py --droid
 droid plugin marketplace add "$PWD/dist/tokeneconomizer-droid"
@@ -207,7 +207,7 @@ POSIX shell script.
 **Grok Build** (experimental)
 
 ```sh
-git clone https://github.com/microsoft/TokenEconomizer.git
+git clone https://github.com/weclara/TokenEconomizer.git
 grok plugin marketplace add "$PWD/TokenEconomizer"
 grok plugin install tokeneconomizer --trust
 ```
@@ -238,7 +238,7 @@ See [its limits](plugin/README.md#antigravity-cli).
 **opencode** (experimental)
 
 ```sh
-git clone https://github.com/microsoft/TokenEconomizer.git
+git clone https://github.com/weclara/TokenEconomizer.git
 mkdir -p ~/.config/opencode/plugins
 ln -s "$PWD/TokenEconomizer/plugin/opencode/tokeneconomizer.ts" ~/.config/opencode/plugins/
 ```
@@ -252,7 +252,7 @@ plugin's commands run from a terminal.
 runs)
 
 ```sh
-git clone https://github.com/microsoft/TokenEconomizer.git
+git clone https://github.com/weclara/TokenEconomizer.git
 ln -s "$PWD/TokenEconomizer/plugin/hermes" ~/.hermes/plugins/tokeneconomizer
 hermes plugins enable tokeneconomizer
 hermes gateway restart

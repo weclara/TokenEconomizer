@@ -10,7 +10,7 @@
     "context"
   ],
   "license": "MIT",
-  "repository": "https://github.com/microsoft/TokenEconomizer",
+  "repository": "https://github.com/weclara/TokenEconomizer",
   "pi": {
     "extensions": [
       "./plugin/pi/tokeneconomizer.ts"

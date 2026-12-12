@@ -807,7 +807,7 @@ def test_a_codex_install_copy_finds_the_core_in_the_marketplace_it_came_from(tmp
         os.symlink(REPO, str(home / ".tmp" / "marketplaces" / "tokeneconomizer"))
     except OSError:
         pytest.skip("symlinks need privileges on Windows")
-    out = te("https://github.com/microsoft/TokenEconomizer.git")
+    out = te("https://github.com/weclara/TokenEconomizer.git")
     assert out.returncode == 0 and "python" in out.stdout, out.stderr[-500:]
 
 

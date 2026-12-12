@@ -1,14 +1,13 @@
-<!-- BEGIN MICROSOFT SECURITY.MD V1.0.0 BLOCK -->
+# Security policy
 
-## Security
+## Reporting
 
-Microsoft takes the security of our software products and services seriously, which
-includes all source code repositories in our GitHub organizations.
+Report a suspected vulnerability through a private report on this repository
+(**Security -> Report a vulnerability**), never in a public issue. Include the affected version, a
+minimal reproduction and the impact you believe it has.
 
-**Please do not report security vulnerabilities through public GitHub issues.**
+## Scope
 
-For security reporting information, locations, contact information, and policies,
-please review the latest guidance for Microsoft repositories at
-[https://aka.ms/SECURITY.md](https://aka.ms/SECURITY.md).
-
-<!-- END MICROSOFT SECURITY.MD BLOCK -->
+This copy derives from the upstream TokenEconomizer project; the security history of the code
+before this copy was taken is recorded upstream. The upstream MIT license and copyright notice are
+retained in [LICENSE](LICENSE).

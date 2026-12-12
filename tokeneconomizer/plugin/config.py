@@ -66,7 +66,7 @@ person can tune by hand:
                                    to count (default 0.9); below it the turn is spared. The local
                                    model's confidences come in coarse steps, so the guard's own
                                    `judge_confidence` would let nearly every local "stuck"
-                                   through; how 0.9 was chosen: microsoft/TokenEconomizer#186;
+                                   through; how 0.9 was chosen: weclara/TokenEconomizer#186;
   * pi_extensions, pi_cli       -- on Pi, the extensions the plugin's own model calls load (a
                                    custom provider's, whose model they could not reach otherwise;
                                    comma-separated paths), and the `pi` they run;

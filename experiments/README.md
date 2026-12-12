@@ -33,7 +33,7 @@ curl -fsSL https://gh.io/copilot-install | VERSION=1.0.84-7 bash     # Copilot C
 **1. Install and check the code.** Every command after `cd experiments` runs from this directory.
 
 ```bash
-git clone https://github.com/microsoft/TokenEconomizer.git && cd TokenEconomizer
+git clone https://github.com/weclara/TokenEconomizer.git && cd TokenEconomizer
 python3 -m venv .venv && . .venv/bin/activate
 pip install -e '.[test,baselines]'        # baselines: aider, for the RepoMap arms
 cd experiments

@@ -24,14 +24,14 @@ def test_a_named_remote_keys_an_export_without_git_metadata_as_its_clones(tmp_pa
     """An export of a checkout in a container, or a new folder per run, holds no `.git`; the
     variable names its repository, so it shares its clones' key."""
     env = make_env(tmp_path)
-    named = make_env(tmp_path, TOKENECONOMIZER_REPO="git@github.com:Microsoft/TokenEconomizer.git")
-    clone = git_repo(str(tmp_path / "TokenEconomizer"), "https://github.com/microsoft/TokenEconomizer")
+    named = make_env(tmp_path, TOKENECONOMIZER_REPO="git@github.com:weclara/TokenEconomizer.git")
+    clone = git_repo(str(tmp_path / "TokenEconomizer"), "https://github.com/weclara/TokenEconomizer")
     export = tmp_path / "runs" / "job-1" / "work"
     export.mkdir(parents=True)
     r = paths.repo_identity(str(export), named)
     assert r.key == paths.repo_identity(clone, env).key
     assert r.how == paths.BY_REMOTE and r.root == str(export)
-    assert r.label == "microsoft/tokeneconomizer" and r.remote == "github.com/microsoft/tokeneconomizer"
+    assert r.label == "weclara/tokeneconomizer" and r.remote == "github.com/weclara/tokeneconomizer"
     # Another run's folder gets the same key; without the variable each folder is its own.
     other = tmp_path / "runs" / "job-2" / "work"
     other.mkdir(parents=True)
@@ -45,7 +45,7 @@ def test_an_empty_value_changes_nothing_and_a_checkouts_own_remote_wins(tmp_path
     export = tmp_path / "work"
     export.mkdir()
     assert paths.repo_identity(str(export), make_env(tmp_path, TOKENECONOMIZER_REPO="")).how == paths.BY_DIR
-    named = make_env(tmp_path, TOKENECONOMIZER_REPO="https://github.com/microsoft/TokenEconomizer")
+    named = make_env(tmp_path, TOKENECONOMIZER_REPO="https://github.com/weclara/TokenEconomizer")
     # A checkout keeps the repository its `origin` names: a value left set in a shell must not
     # merge every repository the person opens into one.
     elsewhere = git_repo(str(tmp_path / "elsewhere"), "https://example.org/team/elsewhere.git")

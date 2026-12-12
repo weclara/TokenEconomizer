@@ -398,8 +398,8 @@ this plugin's guide step by step (Claude Code 2.1.300, Codex 0.153.1, Copilot CL
 
 **Again as a new user, interactively, 2026-10-21** -- one fresh home for all four agents (Claude
 Code 2.1.306, Codex 0.163.0, Copilot CLI 1.0.101, Pi 1.3.0; every model through OpenRouter),
-the main README's Quick start typed as written. `git clone https://github.com/microsoft/…` and
-`pi install git:github.com/microsoft/…` ran unchanged, a `url.insteadOf` in the new user's
+the main README's Quick start typed as written. `git clone https://github.com/weclara/…` and
+`pi install git:github.com/weclara/…` ran unchanged, a `url.insteadOf` in the new user's
 `~/.gitconfig` pointing them at a local repository of the tree. Each agent then ran in its own
 terminal UI: the first-run prompts, every Everyday command, the Update row, and a session that
 ended and was folded and priced. What the run showed:

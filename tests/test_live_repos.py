@@ -98,11 +98,11 @@ def test_a_versioned_home_directory_keeps_only_its_own_sessions(tmp_path, env):
 
 
 def test_clones_and_worktrees_share_one_key_whatever_their_folder_names(tmp_path, env):
-    a = git_repo(str(tmp_path / "TE_MSR"), "git@github.com:Microsoft/TokenEconomizer.git")
-    b = git_repo(str(tmp_path / "TokenEconomizer"), "https://github.com/microsoft/TokenEconomizer")
+    a = git_repo(str(tmp_path / "TE_MSR"), "git@github.com:weclara/TokenEconomizer.git")
+    b = git_repo(str(tmp_path / "TokenEconomizer"), "https://github.com/weclara/TokenEconomizer")
     wt = worktree(a, str(tmp_path / "wt" / "agent-af30"))
     keys = {paths.repo_identity(d, env).key for d in (a, b, wt)}
-    assert keys == {f"tokeneconomizer-{paths.digest('github.com/microsoft/tokeneconomizer')}"}
+    assert keys == {f"tokeneconomizer-{paths.digest('github.com/weclara/tokeneconomizer')}"}
     # A repository with no remote is keyed by its main checkout, and so is its worktree.
     local = git_repo(str(tmp_path / "local"))
     lwt = worktree(local, str(tmp_path / "local-wt"))
@@ -245,9 +245,9 @@ def test_a_clone_under_another_folder_name_is_carried_over_whole(tmp_path, env):
 
 
 def test_an_old_remote_carries_its_learned_state_under_the_new_name(tmp_path, env):
-    """`aaron-jx-li/tokeneconomizer` moved to `microsoft/tokeneconomizer`: the micro-skill state
+    """`aaron-jx-li/tokeneconomizer` moved to `weclara/tokeneconomizer`: the micro-skill state
     is filed by repository name, so it is renamed with the move."""
-    clone = git_repo(str(tmp_path / "tokeneconomizer"), "https://github.com/microsoft/te")
+    clone = git_repo(str(tmp_path / "tokeneconomizer"), "https://github.com/weclara/te")
     old = f"tokeneconomizer-{paths.digest('github.com/aaron-jx-li/te')}"
     st = state(env, old)
     legacy_session(st, "s1", transcript(tmp_path / "s1.jsonl", clone))
@@ -256,8 +256,8 @@ def test_an_old_remote_carries_its_learned_state_under_the_new_name(tmp_path, en
     assert repos.needs_migration(root)
     repos.run_migration(root, env)
     new = state(env, paths.repo_identity(clone, env).key)
-    path = new.path("mechanisms", "envfacts_state", "microsoft__te.json")
-    assert json.load(open(path))["repo"] == "microsoft/te"
+    path = new.path("mechanisms", "envfacts_state", "weclara__te.json")
+    assert json.load(open(path))["repo"] == "weclara/te"
     assert not repos.needs_migration(root)
 
 
@@ -644,7 +644,7 @@ def test_each_agents_session_from_a_project_leaves_the_home_directory(
 @pytest.mark.parametrize("host", AGENTS)
 def test_each_agents_state_follows_a_renamed_remote_under_its_new_name(
         tmp_path, env, monkeypatch, host):
-    """A remote that moves (`aaron-jx-li/…` to `microsoft/…`) changes the key and the name the
+    """A remote that moves (`aaron-jx-li/…` to another owner's `…`) changes the key and the name the
     mechanisms file their state under; Codex's capability state is filed by name too."""
     repo_dir = git_repo(str(tmp_path / "widget"), "https://github.com/acme/widget")
     for i in range(4):
