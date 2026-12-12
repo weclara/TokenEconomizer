@@ -45,7 +45,7 @@ tools:
   edit:
   bash: true
 safe-outputs:
-  # The microsoft org forbids GITHUB_TOKEN from opening pull requests. gh-aw then pushes the
+  # Upstream, the microsoft org forbade GITHUB_TOKEN from opening pull requests, so gh-aw pushes the
   # branch and opens a "[scout] ..." issue whose "Create the pull request" link a maintainer
   # clicks; the status comment on the confirmed issue links to it.
   create-pull-request:

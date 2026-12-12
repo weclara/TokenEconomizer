@@ -30,7 +30,7 @@ concurrency:
 jobs:
   sweep:
     # A fork carries this file too; it should not open pull requests on its own schedule.
-    if: github.repository == 'microsoft/TokenEconomizer' || github.event_name == 'workflow_dispatch'
+    if: github.repository == 'weclara/TokenEconomizer' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
